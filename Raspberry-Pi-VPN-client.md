@@ -38,9 +38,9 @@ Endpoint = AWS-Public-IP:Port
 AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 10
 
-systemctl enable wg-quick@wg0 --now
-
 wg-quick up wg0
+
+systemctl enable wg-quick@wg0 --now
 
 wg show
 ```
