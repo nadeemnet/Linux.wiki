@@ -33,5 +33,9 @@ Starting with RHEL 8, network-scripts are no more supported. NMCLI is the prefer
  nmcli connection up mgmt (This activates the connection profile)
 ```
 
+**DNS**.  
+How to find out current DNS resolvers.  `resolvectl status`.  
+How to flush DNS entries.  `resolvectl flush-caches`   
+resolvectl may be used to resolve domain names, IPv4 and IPv6 addresses, DNS resource records and services with the systemd-resolved.service
 
 # Processes
