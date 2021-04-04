@@ -1,4 +1,4 @@
-# Building Raspberry Pi as WireGuard VPN client
+## Building Raspberry Pi as WireGuard VPN client
 
 Raspberry Pi was installed with Ubuntu 20.04 LTS Server.
 
@@ -38,4 +38,9 @@ Endpoint = AWS-Public-IP:Port
 AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 10
 
+systemctl enable wg-quick@wg0 --now
+
+wg-quick up wg0
+
+wg show
 ```
