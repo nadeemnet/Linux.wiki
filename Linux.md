@@ -39,3 +39,9 @@ How to flush DNS entries.  `resolvectl flush-caches`
 resolvectl may be used to resolve domain names, IPv4 and IPv6 addresses, DNS resource records and services with the systemd-resolved.service
 
 # Processes
+
+`ps aux` shows all process `ps -ef`.  
+`ps -fax` shows hierarchical relationship between process    
+`ps -fu Linda` shows all processes owned by user Linda.  
+`ps -f -C sshd` shows process tree for a specific process.  
+`ps -eo pid,ppid,user,cmd` for customized output.  
