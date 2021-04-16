@@ -1,0 +1,1 @@
+`lscpu` display information about the CPU architecture.  
