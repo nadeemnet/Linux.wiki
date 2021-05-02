@@ -5,7 +5,7 @@ For public keys `chmod 644 public_key.pub`
 
 ### How to create a ssh key pair.
 `ssh-keygen -t rsa -b 4096 -N '' -C "example@email.com" -f ~/.ssh/id_rsa`.  
-This will generate two keys. [private key test and public key test.pub]. -N option is used for new_passphrase and -C is comment.  
+This will generate two keys. [private key id_rsa and public key ida_rsa.pub]. -N option is used for new_passphrase and -C is comment.  
 
 ### How to copy ssh public key to the server.
 `ssh-copy-id -f test.pub test@192.168.10.21`   
