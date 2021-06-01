@@ -13,3 +13,6 @@ This copies test.pub file into /home/test/.ssh/authorized_keys file. If the .ssh
 `cat ~/.ssh/id_rsa.pub | ssh username@remote_host "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"`   
 && in the command above means --> run second command only if the first one passes.  
 
+### How to add user and add it to a group
+`useradd <user>`   
+`usermod -a -G <group> <user>`    
