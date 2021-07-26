@@ -17,6 +17,9 @@ subnet 192.168.10.0 netmask 255.255.255.0 {
 
 systemctl enable  isc-dhcp-server.service --now
 
+DHCP leases are available in following file.
+/var/lib/dhcp/dhcpd.leases
+
 ```
 
 ### WireGuard Configuration
